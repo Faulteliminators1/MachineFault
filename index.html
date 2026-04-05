@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Smart Machine Fault Detection System</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1 id="title">🤖 Smart Machine Fault Detection</h1>
+            <div class="controls">
+                <select id="language-select">
+                    <option value="en">English</option>
+                    <option value="hi">Hindi</option>
+                    <option value="hinglish">Hinglish</option>
+                </select>
+                <button id="theme-toggle" class="icon-btn" title="Toggle Theme">🌙</button>
+            </div>
+        </header>
+        
+        <main class="card">
+            <p id="description">Describe the symptoms of your machine to get possible faults and solutions.</p>
+            
+            <div class="input-wrapper">
+                <textarea id="symptoms-input" placeholder="E.g., The machine is making a loud noise and overheating..."></textarea>
+                <button id="mic-btn" class="mic-btn" title="Voice Input">
+                    <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor">
+                        <path d="M12 14c1.66 0 3-1.34 3-3V5c0-1.66-1.34-3-3-3S9 3.34 9 5v6c0 1.66 1.34 3 3 3z"/>
+                        <path d="M17 11c0 2.76-2.24 5-5 5s-5-2.24-5-5H5c0 3.53 2.61 6.43 6 6.92V21h2v-3.08c3.39-.49 6-3.39 6-6.92h-2z"/>
+                    </svg>
+                </button>
+            </div>
+            
+            <div class="symptom-chips">
+                <span class="chip-label" id="chips-label">Common Symptoms:</span>
+                <button class="chip" data-val="Overheating">🔥 Overheating</button>
+                <button class="chip" data-val="Loud noise">🔊 Loud Noise</button>
+                <button class="chip" data-val="Smoke">💨 Smoke</button>
+                <button class="chip" data-val="Not starting">❌ Not Starting</button>
+                <button class="chip" data-val="Oil leak">🛢️ Oil Leak</button>
+                <button class="chip" data-val="Vibration">📳 Vibration</button>
+                <button class="chip" data-val="Burning smell">👃 Burning Smell</button>
+                <button class="chip" data-val="Slow speed">🐌 Slow Speed</button>
+                <button class="chip" data-val="Sparking">⚡ Sparking</button>
+                <button class="chip" data-val="Error code">📟 Error Code</button>
+            </div>
+            
+            <button id="detect-btn">
+                <span id="btn-text">Detect Fault 🔍</span>
+                <span id="loading-spinner" class="spinner hidden"></span>
+            </button>
+
+            <div id="result-container" class="hidden"></div>
+        </main>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,11 @@
+{
+  "name": "smart-machine-fault-detection",
+  "version": "1.0.0",
+  "description": "AI-based Smart Machine Fault Detection System",
+  "scripts": {
+    "dev": "netlify dev"
+  },
+  "devDependencies": {
+    "netlify-cli": "^17.0.0"
+  }
+}
